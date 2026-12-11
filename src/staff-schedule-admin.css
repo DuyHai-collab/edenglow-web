@@ -1,0 +1,43 @@
+.schedule-admin-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(320px,.9fr);gap:18px;align-items:start}
+.schedule-editor,.schedule-overview{padding:24px}
+.schedule-editor h2,.schedule-overview h2{font:700 18px Manrope;color:var(--green);margin:7px 0 20px}
+.schedule-field{display:grid;gap:8px;margin:16px 0;color:#62535a;font-size:12px;font-weight:700}
+.schedule-field select,.schedule-field input{width:100%;height:43px;border:1px solid var(--line);border-radius:10px;background:#fff;padding:0 12px;color:var(--ink);font:inherit}
+.schedule-week{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.schedule-week button{border:1px solid var(--line);border-radius:10px;background:#fff;color:#806d75;padding:11px 6px;font-weight:700;font-size:11px}
+.schedule-week button.selected{border-color:#d99caf;background:#fff0f4;color:#a95372}
+.schedule-week button small{display:block;margin-top:5px;font-size:9px;font-weight:500;color:var(--muted)}
+.schedule-date-picks{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px;max-height:230px;overflow:auto;padding:2px 3px 3px 0}
+.schedule-date-picks button{display:grid;gap:4px;justify-items:center;border:1px solid var(--line);border-radius:10px;background:#fff;color:#806d75;padding:9px 5px;font-size:10px}
+.schedule-date-picks button.selected{border-color:#d99caf;background:#fff0f4;color:#a95372}
+.schedule-date-picks button b{font-size:10px}
+.schedule-date-picks button span{font-variant-numeric:tabular-nums}
+.schedule-date-picks button small{font-size:9px;color:var(--muted)}
+.schedule-date-preview{display:grid;gap:5px;padding:11px 12px;border-radius:10px;background:#fff7f9;color:#a95372;font-size:10px;line-height:1.6}
+.schedule-date-preview b{font-size:10px}
+.schedule-date-preview span{color:#816b74}
+.schedule-time-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.schedule-date-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.schedule-note{padding:12px;border-radius:10px;background:#fff4f7;color:#927e86;font-size:11px;line-height:1.6}
+.schedule-person-row{display:flex;gap:11px;align-items:flex-start;padding:15px 0;border-bottom:1px solid var(--line)}
+.schedule-person-row:last-child{border-bottom:0}
+.schedule-person-avatar{width:36px;height:36px;flex:0 0 36px;border-radius:12px;background:#faeaf0;color:#a95372;display:grid;place-items:center;font-weight:700}
+.schedule-person-row>div:nth-child(2){min-width:0;flex:1}
+.schedule-person-row b,.schedule-person-row small{display:block}
+.schedule-person-row b{font-size:12px;color:var(--ink)}
+.schedule-person-row small{margin-top:4px;font-size:10px;color:var(--muted)}
+.schedule-day-summary{margin-top:7px;font-size:10px;line-height:1.6;color:#8c6f7b}
+.schedule-state{padding:5px 8px;border-radius:20px;background:#f5f0ec;color:#8d8177;font-size:9px;white-space:nowrap}
+.schedule-state.assigned{background:#faeaf0;color:#a95372}
+.staff-assigned-schedule,.staff-assigned-appointments{margin-bottom:16px;padding:22px}
+.staff-schedule-period{margin:17px 0 12px;color:#927e86;font-size:11px;font-weight:600}
+.staff-workday-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(145px,1fr));gap:9px}
+.staff-workday{display:grid;gap:5px;padding:12px;border:1px solid var(--line);border-radius:11px;background:#fffdfd}
+.staff-workday b{font-size:11px;color:#a95372;text-transform:capitalize}
+.staff-workday span,.staff-workday small{font-size:10px;color:#806d75}
+.staff-weekly-days{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.staff-weekly-days>span{display:grid;gap:6px;padding:11px 8px;border:1px solid var(--line);border-radius:10px;color:#927e86;font-size:10px;text-align:center}
+.staff-weekly-days>span.working{border-color:#edc6d2;background:#fff1f5;color:#a95372;font-weight:700}
+.staff-weekly-days small{font-size:9px;font-weight:400;color:inherit}
+@media(max-width:900px){.schedule-admin-grid{grid-template-columns:1fr}}
+@media(max-width:480px){.schedule-week{grid-template-columns:repeat(2,minmax(0,1fr))}.schedule-editor,.schedule-overview{padding:17px}.schedule-state{font-size:8px}}

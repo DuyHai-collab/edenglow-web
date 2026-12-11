@@ -1,0 +1,26 @@
+.service-img{position:relative}
+.service-favorite{position:absolute;right:12px;top:12px;width:34px;height:34px;border:1px solid #ffffffa8;border-radius:50%;background:#ffffffed;color:#405849;font-size:20px;line-height:1;display:grid;place-items:center;box-shadow:0 3px 12px #26382e18;z-index:2}
+.service-favorite:hover,.service-favorite.active{color:#c64f63;background:#fff}
+.promo-hero{background:linear-gradient(115deg,#304b3c,#45644d 65%,#758773);transition:background .3s ease}
+.promo-hero.massage{background:linear-gradient(115deg,#35534c,#57786b 65%,#9aaf9b)}
+.promo-hero.nail,.promo-hero.makeup{background:linear-gradient(115deg,#704a4c,#a86e6b 65%,#d6aaa0)}
+.promo-hero.skin,.promo-hero.body{background:linear-gradient(115deg,#685745,#9a8062 65%,#d5ba95)}
+.promo-hero.hair,.promo-hero.lash{background:linear-gradient(115deg,#514365,#78648d 65%,#b4a4c7)}
+.promo-hero .hero-copy{max-width:72%;z-index:1}
+.promo-hero .hero-copy h2{max-width:700px}
+.promo-actions{display:flex;align-items:center;gap:9px;margin-top:17px}
+.promo-actions .btn{margin-top:0;background:#fff;color:#304b3c}
+.promo-favorite{width:38px;height:38px;border:1px solid #ffffff70;border-radius:11px;background:#ffffff20;color:white;font-size:20px}
+.promo-dots{display:flex;gap:6px;margin-top:17px}
+.promo-dots button{width:7px;height:7px;padding:0;border:0;border-radius:9px;background:#ffffff70;transition:width .2s ease}
+.promo-dots button.active{width:22px;background:#fff}
+.promo-service-art{position:relative;z-index:1;display:grid;justify-items:center;gap:14px;margin-right:3%;min-width:130px}
+.promo-service-art span{font-size:72px;filter:drop-shadow(0 12px 10px #15291e36);animation:promo-float 2.8s ease-in-out infinite}
+.promo-service-art small{font-size:10px;color:#ffffffc9;letter-spacing:1px}
+.favorite-empty{min-height:270px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:32px}
+.favorite-empty-icon{width:58px;height:58px;border-radius:18px;background:#edf1ec;color:#46634e;display:grid;place-items:center;font-size:29px}
+.favorite-empty h2{font:700 19px Manrope;margin:17px 0 6px;color:#314c3d}
+.favorite-empty p{color:var(--muted);font-size:12px;margin:0 0 18px}
+@keyframes promo-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@media(max-width:760px){.promo-hero .hero-copy{max-width:75%}.promo-service-art{min-width:70px;margin-right:0}.promo-service-art span{font-size:48px}.promo-hero .hero-copy h2{font-size:20px}.favorite-empty{min-height:220px}}
+@media(prefers-reduced-motion:reduce){.promo-service-art span{animation:none}}

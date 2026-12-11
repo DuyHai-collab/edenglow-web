@@ -1,0 +1,21 @@
+:root{--ink:#49343d;--muted:#927e86;--line:#f1e3e8;--paper:#fff8fa;--white:#fff;--green:#bd6d89;--green2:#faeaf0;--peach:#fff0f4;--gold:#c58c65;--red:#bd6478;--shadow:0 18px 55px #58364212}
+body{background:#fff8fa;color:#49343d}
+.sidebar,.topbar{background:#fffdfd}
+.logo{background:#bd6d89}
+.nav button:hover,.nav button.active{background:#faeaf0;color:#a94f70}
+.branch{border-color:#f1e3e8;background:#fffdfd}
+.branch-ico,.member-gem,.favorite-empty-icon{background:#fff0f4;color:#b35d7c}
+.btn{background:#bd6d89;box-shadow:0 5px 14px #bd6d8928}
+.btn:hover{background:#a95372}
+.btn.light{color:#a95372;border-color:#edd6df;background:#fffdfd;box-shadow:none}
+.help-card,.profile-summary,.catalog-toolbar,.member-card{background:#fff3f6}
+.help-card button{color:#a95372}
+.hero,.profile-cover{background:linear-gradient(115deg,#b65f7d,#d9849e 70%,#efb8c6)}
+.promo-hero,.promo-hero.massage,.promo-hero.nail,.promo-hero.makeup,.promo-hero.skin,.promo-hero.body,.promo-hero.hair,.promo-hero.lash{background:linear-gradient(115deg,#b65f7d,#d9849e 68%,#efb8c6)!important}
+.promo-actions .btn{color:#a95372}
+.service-favorite:hover,.service-favorite.active{color:#c44268}
+.status.confirmed,.account-state-active{background:#f8e8ee;color:#a95372}
+.member-progress i{background:#d47e99}
+.category-picker-trigger.open,.category-picker-trigger:focus-visible,.catalog-search:focus-within{border-color:#cf8aa0;box-shadow:0 0 0 3px #f8e8ee}
+.catalog-categories button.active{background:#bd6d89;color:#fff}
+::selection{background:#f3d5df;color:#49343d}
